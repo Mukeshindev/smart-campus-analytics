@@ -1,4 +1,3 @@
-
 .venv/
 
 __pycache__/
@@ -9,8 +8,6 @@ data/output/
 data/*.csv
 data/*.jpg
 data/*.png
-
-data/videos/*.mp4
 
 .vscode/
 .idea/
