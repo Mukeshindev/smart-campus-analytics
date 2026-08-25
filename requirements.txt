@@ -1,0 +1,8 @@
+ultralytics
+opencv-python
+torch
+torchvision
+streamlit
+pandas
+numpy
+reportlab
